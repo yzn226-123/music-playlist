@@ -2,6 +2,9 @@
 
 Vue 3 + Pinia + localStorage 实现的音乐歌单管理页面，作业提交用。
 
+**在线演示**：https://yzn226-123.github.io/music-playlist/
+**源码仓库**：https://github.com/yzn226-123/music-playlist
+
 ## 功能对照（README 里的 7 条要求）
 
 | 要求 | 实现位置 |
